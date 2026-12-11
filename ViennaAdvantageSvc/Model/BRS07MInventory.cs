@@ -20,6 +20,9 @@ namespace BRS07Svc.Model
             mInventory = (MInventory)inventory;
         }
 
+        /**
+         * before save method
+         */
         public override bool BeforeSave(bool newRecord, out bool skipBase)
         {
             skipBase = false;
